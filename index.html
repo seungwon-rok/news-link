@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News Feeder</title>
+<style>
+  body { font-family: -apple-system, "Malgun Gothic", sans-serif; max-width: 520px; margin: 48px auto; padding: 0 20px; color: #222; }
+  code { display: block; padding: 12px; background: #f3f3f3; border-radius: 8px; word-break: break-all; font-size: 15px; }
+  button { margin-top: 12px; padding: 10px 16px; border: 0; border-radius: 8px; background: #fee500; font-size: 15px; }
+</style>
+</head>
+<body>
+<p id="msg">News Feeder</p>
+<script>
+  // ?u=<원문 URL>  → 원문으로 이동 (카카오 등록 도메인 경유용)
+  // ?code=<인가코드> → 최초 1회 카카오 연결 시 인가 코드 표시
+  const p = new URLSearchParams(location.search);
+  const u = p.get("u"), code = p.get("code");
+  const msg = document.getElementById("msg");
+  if (u && /^https?:\/\//i.test(u)) {
+    msg.textContent = "원문으로 이동 중…";
+    location.replace(u);
+  } else if (code) {
+    msg.innerHTML = "카카오 인가 코드 (터미널에 붙여넣기):<code id='c'></code><button id='b'>복사</button>";
+    document.getElementById("c").textContent = code;
+    document.getElementById("b").onclick = () => navigator.clipboard.writeText(code).then(() => b.textContent = "복사됨");
+  }
+</script>
+</body>
+</html>
