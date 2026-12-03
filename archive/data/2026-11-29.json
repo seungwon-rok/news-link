@@ -1,0 +1,153 @@
+{
+ "date": "2026-11-29",
+ "version": 1,
+ "items": [
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "국민銀 \"내년 평균 환율 1,320원, 상고하저\"",
+   "lines": [
+    "KB국민은행, 내년 달러-원 점진적 하락 전망",
+    "반도체 수출 호황에 달러 공급 우위, 흑자가 지지",
+    "원화 강세 기조 속 1,200원대 진입 가능성도 언급"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447054",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": "연합인포맥스 4위"
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "한은 금리 인상 재개…글로벌 긴축 시계 빨라져",
+   "lines": [
+    "세계 물가상승률 4.9%로 재상승, 美 근원PCE 3.3%",
+    "美 성장률 4.3%, ECB도 금리인상 검토, 한은은 인상 재개",
+    "고유가·AI 투자 수요가 겹쳐 긴축 장기화 가능성"
+   ],
+   "source": "매일경제 경제",
+   "url": "https://www.mk.co.kr/news/world/12220621",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "증안펀드 가동 임박…코스피 하루 4%대 반등",
+   "lines": [
+    "정부 증안펀드 투입 의지에 코스피 하루 4% 넘게 급등",
+    "금융권 10조원대 조성 논의, 5대 금융 출자 확대도 검토",
+    "펀드는 바닥 다지기 재료, 반등 지속은 수급이 관건"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447041",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": "연합인포맥스 7위"
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "SK하이닉스, 자사주 매수 하루 70만주로 확대",
+   "lines": [
+    "30일 장중 자사주 70만주 매수 신고, 기존의 두 배",
+    "주가가 6월 장중 고점 대비 60% 넘게 하락한 상황",
+    "지난달 이사회 결정 매입 가속, 주가 방어 의지 표명"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447051",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": "연합인포맥스 6위"
+  },
+  {
+   "category": "산업·기업전략",
+   "sector": null,
+   "label": "산업, 기업전략",
+   "region": "국내",
+   "headline": "GS, 동해 AI데이터센터 착공…30조 투자",
+   "lines": [
+    "GS그룹이 강원 동해에서 AI 데이터센터 착공식 개최",
+    "총 30조원 투자, 정부 메가프로젝트 첫 GW급 착공",
+    "에너지 그룹의 AI 인프라 진출로 사업 재편 가속"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447053",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "산업·기업전략",
+   "sector": null,
+   "label": "산업, 기업전략",
+   "region": "국내",
+   "headline": "포스코 임단협 최종 타결…5개월 진통 끝",
+   "lines": [
+    "2차 잠정합의안, 찬성 65.01%(5,936표)로 가결",
+    "약 5개월 만에 마무리, 기본급 2.6% 인상 합의",
+    "철강 업황 부진 속 노사 갈등 리스크 해소"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447060",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "M&A",
+   "sector": null,
+   "label": "M&A",
+   "region": "해외",
+   "headline": "美 유나이티드피델리티은행 파산, 퍼스트시티즌스 인수",
+   "lines": [
+    "美 인디애나 소재 은행 폐쇄, 2년 만의 최대 규모 파산",
+    "FDIC 발표, 퍼스트시티즌스가 예금·자산 인수",
+    "금리 부담 속 중소은행 부실과 인수합병 재편 신호"
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaTNrOUM2bGxPN1JCeFAyRWhrUlJoQWN3TThQTERfMGp5ZGRXNTRWR3paSlp0NHludEZZN3ZrV0hSeFYtcUNCQlFTSlFPbWVZYTNSdUpDbzYtUXQ4OXFEdFhxeG80THotOF80X0lPNmlyRGhzVnhBMWMwZkU1WXNKa2VJOV9SZUlHUTh0WEJTdUdWNVl3czFab2h0UWV6dGVyMjNYLVdjOWZDNzZuYlJ6YjE3VF9sODRyQk5ndlJNem5xeW5SM3loRV9pcmFDYm9OUFg4R29MS0pIcTZRcURZajE5UVVQdmpP?oc=5",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "해외",
+   "headline": "S&P, 프랑스 신용등급 전망 '부정적'으로 하향",
+   "lines": [
+    "S&P, 등급은 A+ 유지하고 전망만 안정적→부정적",
+    "재정 건전화 차질과 정치적 분열 위험을 이유로 제시",
+    "유로존 재정·정치 리스크가 국채 시장 변수로 부상"
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHlHVU5tTTJaQ21PUzY4S1VubHVSYk5rMy1rRFJYbWpKTUNLR0ljaGNMTklRLTVGSC1YN3FLeV9BNFRVbmMzM25jckV0MHJ0ME5GMGxheEwtS2lNWWVTc1lGdkloLURKc2FxWEkwZ3plS0ZFV2hqR09DNEpmeGp0QV85alE0c0xINHV1bTZSUko1UklHZk5DYUtsWmptekpxN3JjakVWeFItNjhMYllSMF96QWVzOU1LeW5JcnNNNkhiYXhpSUE?oc=5",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [],
+ "weekly_report": null,
+ "shortfall_reason": null
+}

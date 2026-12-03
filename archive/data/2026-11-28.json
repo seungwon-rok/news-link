@@ -1,0 +1,153 @@
+{
+ "date": "2026-11-28",
+ "version": 1,
+ "items": [
+  {
+   "category": "M&A",
+   "sector": null,
+   "label": "M&A",
+   "region": "국내",
+   "headline": "맥쿼리, 화성코스메틱·나우코스 인수",
+   "lines": [
+    "맥쿼리자산운용, 운용 PEF로 화장품 ODM 2곳 인수",
+    "글로벌 PEF가 K뷰티 제조 기반을 직접 확보",
+    "ODM 업계, 사모펀드 주도 재편 가속 신호"
+   ],
+   "source": "연합뉴스 마켓",
+   "url": "https://www.yna.co.kr/view/AKR20261127108500008",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "한은 인상 시작일 뿐…글로벌 긴축 재가속",
+   "lines": [
+    "세계 물가상승률 4.9%로 재상승, 美 근원PCE 3.3%",
+    "美 성장률 4.3%, ECB도 지난달 금리인상 검토",
+    "고유가·AI 투자 수요로 긴축 장기화 가능성"
+   ],
+   "source": "매일경제 경제",
+   "url": "https://www.mk.co.kr/news/world/12220621",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "코스피 4.3% 급등 4,915…코스닥 8%대 반등",
+   "lines": [
+    "코스피 4,900선 회복, 코스닥 8.1% 올라 708.99",
+    "외국인 1조원 넘게 순매수, 삼성전자·하이닉스 강세",
+    "증안펀드 가동 기대가 반등 동력, 변동성은 지속"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261127120451008",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "국민연금 적립금 석달 새 202조원 감소",
+   "lines": [
+    "3분기 말 적립금 1,664조원, 수익률 13.28%",
+    "국내주식 평가손이 가장 컸고 해외자산도 하락",
+    "대형 연기금 리밸런싱이 증시 수급 변수로 부상"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261127153400530",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "산업·기업전략",
+   "sector": null,
+   "label": "산업, 기업전략",
+   "region": "국내",
+   "headline": "현대차 \"中과 원가 30% 격차, 3년 내 축소\"",
+   "lines": [
+    "장재훈 부회장, 중국 업체와 원가 격차 30% 인정",
+    "3년 안에 격차를 최대한 줄이겠다고 밝힘",
+    "中 업체와 원가 경쟁이 완성차 전략의 핵심 과제"
+   ],
+   "source": "연합뉴스 산업",
+   "url": "https://www.yna.co.kr/view/AKR20261127119800003",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "산업·기업전략",
+   "sector": null,
+   "label": "산업, 기업전략",
+   "region": "국내",
+   "headline": "GS, 동해 AI데이터센터 첫 삽",
+   "lines": [
+    "GS그룹, 동해에서 AI 데이터센터 착공식 개최",
+    "총 30조원 규모 투자, 정부 메가프로젝트 첫 착공",
+    "에너지·인프라 그룹의 AI 인프라 사업 본격 진출"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261127140100003",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "M&A",
+   "sector": null,
+   "label": "M&A",
+   "region": "해외",
+   "headline": "버라이즌, 60억달러 규모 Fidium 인수 협상",
+   "lines": [
+    "버라이즌이 Fidium 인수를 놓고 협상 중",
+    "FT 보도, 거래 규모는 약 60억달러",
+    "통신사의 광대역 자산 확보 경쟁 재점화"
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMG12dXVFaTVOY1I4QnVlelVHenRWT3RKNDA4RWotOXZLSTF0ZThySjZUWlcycnlwNmZ4cjF3SDZIbUdydlJVOWNxNjlqcVBYb3RjcTZSbjNpRkZPZUZBUkxtSWlwVzZENnZIVkNzVFBfTndxc25wN2RobHZSajFLVTlxYVRCcXA3U2FadjlTUS1kNVlOaUVGVlVqUHktUF8yX3pWSmNLY0JKOXAzV2lz?oc=5",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "산업·기업전략",
+   "sector": null,
+   "label": "산업, 기업전략",
+   "region": "해외",
+   "headline": "SAP, AI 전환 속 대규모 감원 검토",
+   "lines": [
+    "SAP가 대규모 인력 감축을 검토 중(소식통)",
+    "AI가 소프트웨어 산업 구조를 바꾸는 흐름 반영",
+    "소프트웨어 업계 인력·비용 구조 재편 압력 확대"
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXlTRnczX1kzVVFWNmpBWWZscmx0cGVUUGNOMFctTUV5WmJVa1NrQ3N1NmFURDhfNUVEUXJiU09lc1NPV1UyUms1ZUdpMFMwZHdnaHcxcjJHdjBuQWRpZ2dwZ3ZVUUxBTU1fMHpLYl9pSExQOTVURGpSZ3JLazhwSVpWUkdJeGVsaElsZTNPVUY3N0JoUlVfcm5qbEhoQ2JYQ3lpWXBJU2g?oc=5",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [],
+ "weekly_report": null,
+ "shortfall_reason": null
+}

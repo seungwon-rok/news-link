@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>News Feeder 아카이브</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">News Feeder <span>아카이브</span></a>
+  <label class="search">
+    <span class="sr">기사 검색</span>
+    <input id="q" type="search" placeholder="기업, 키워드, 매체로 검색" autocomplete="off">
+  </label>
+</header>
+
+<div class="layout">
+  <aside class="rail" aria-label="업종 흐름">
+    <section class="panel">
+      <div class="panel-head">
+        <h2>업종별 등장 흐름</h2>
+        <div class="seg" role="group" aria-label="집계 기간">
+          <button type="button" data-range="7" aria-pressed="false">7일</button>
+          <button type="button" data-range="30" aria-pressed="true">30일</button>
+        </div>
+      </div>
+      <p class="hint">칸을 누르면 그날 브리핑, 업종 이름을 누르면 그 업종 기사만 모아 봄</p>
+      <div id="heat" class="heat"></div>
+      <details class="table-view">
+        <summary>표로 보기</summary>
+        <div id="heat-table"></div>
+      </details>
+    </section>
+
+    <section class="panel">
+      <h2>분류별 누적 기사 수</h2>
+      <div id="mix" class="mix"></div>
+    </section>
+  </aside>
+
+  <main id="main" class="main" tabindex="-1">
+    <nav class="daynav" aria-label="날짜 이동">
+      <button type="button" id="prev">이전 날</button>
+      <select id="date" aria-label="날짜 선택"></select>
+      <button type="button" id="next">다음 날</button>
+    </nav>
+    <div id="view"></div>
+  </main>
+</div>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="data/all.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

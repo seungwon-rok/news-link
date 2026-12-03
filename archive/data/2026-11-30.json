@@ -1,0 +1,153 @@
+{
+ "date": "2026-11-30",
+ "version": 1,
+ "items": [
+  {
+   "category": "M&A",
+   "sector": null,
+   "label": "M&A",
+   "region": "국내",
+   "headline": "미래에셋, 디지털엑스 인수 셈법 꼬였다",
+   "lines": [
+    "미래에셋이 코인거래소 디지털엑스 인수를 추진 중",
+    "박현주 회장의 3000억 구상으론 인수 자금 부족 보도",
+    "코인거래소 지배구조 재편, 대주주 자금력이 변수(해석)"
+   ],
+   "source": "딜사이트",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80TDBsU0RfY295b25rUlhWR1hZR21kNXRVWmJ1TzNzMEtYamtvSk9sZDNmTFpEandGbDBia3libmFuUDRnMGxLRUVBU1hTeVU?oc=5",
+   "relaxed": [],
+   "exclusive": true,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "한은 \"반도체 호황이 더한 576조원\"",
+   "lines": [
+    "한은, 올해 반도체 호황이 기업 부가가치 576조 늘렸다 분석",
+    "귀속은 기업 57%·정부 31%·가계 7%, 가계는 41조원 수준",
+    "소득 개선이 내년부터 내수를 뒷받침할지가 성장의 관건"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261127144900002",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "시총 미달해도 이익 내면 상장폐지 면한다",
+   "lines": [
+    "거래소, 시총 미달 시 퇴출하는 상폐 요건 완화 방침",
+    "세전이익 10억 이상 코스닥사는 시총 200억 미달해도 유지",
+    "증시 부진기 퇴출 부담 완화, 중소형주 투자심리에 영향"
+   ],
+   "source": "더벨",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzRtRElVSmZTLXdreFZJbF9UY1NJZDl6NWR0aFdydnJwSGdLT1FrN3Rnakt1T0R4WnVZRjRsWlYzT2VPdDRqaUlGeW1qa0ZfcHdVRkkySUt0a2dfUW93cFk4UWlNMmJOaFpoMkRrUEUyT1FoVXJOWTNNTWRRMW9sMFBpY1NDMW9OSnZJ?oc=5",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "증안펀드 10조원대 납입 결정, 확대도 검토",
+   "lines": [
+    "금융권, 기존 약정 10.76조원 증안펀드 출자 납입 결정",
+    "발동요건 재논의, 20조원대 확대 검토 보도도 나와",
+    "증시 하방 방어책이나 규모·효과 논란은 남아 있다"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261129053400002",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업·기업전략",
+   "sector": null,
+   "label": "산업, 기업전략",
+   "region": "국내",
+   "headline": "CJ대한통운, 인천항 해상특송으로 직구 공략",
+   "lines": [
+    "CJ대한통운이 인천항 해상특송센터를 본격 가동",
+    "통관 3분·배송 3일, 중국 직구 해상 배송 원스톱 구축",
+    "직구 물류가 항공에서 해상으로 확장, 경쟁 구도 변화"
+   ],
+   "source": "딜사이트",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYb2hzeEJVVlAyaDBmTDZYQWtZbXhhT1FxbUpFcmNNRkZVUWY2UFh0Q0pSSDlRb25HaFpuQ3JWS1RYSXNUamtWOVVvbW1odkE?oc=5",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": "딜사이트 2위"
+  },
+  {
+   "category": "산업·기업전략",
+   "sector": null,
+   "label": "산업, 기업전략",
+   "region": "국내",
+   "headline": "SK, AI 기업 100개 묶어 100조 생태계 구축",
+   "lines": [
+    "SK가 K-AI 얼라이언스를 100개사·100조원 규모로 키운다",
+    "국내외 AI 기업 연합체, 회원사 기업가치 합계 100조 목표",
+    "그룹 차원의 AI 생태계 주도권 확보 시도로 풀이(해석)"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261129020300003",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "해외",
+   "headline": "OPEC+, 2027년 핵심 결정 합의 못 해",
+   "lines": [
+    "OPEC+가 2027년 생산 핵심 사안에서 진전을 내지 못함",
+    "생산 점검은 2027년으로 연장, 1분기 쿼터는 동결 보도",
+    "회원국 간 균열과 전쟁 불확실성으로 유가 변동성 지속"
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업·기업전략",
+   "sector": null,
+   "label": "산업, 기업전략",
+   "region": "해외",
+   "headline": "美, 엔비디아 대중 AI칩 규제 강화 시사",
+   "lines": [
+    "미국이 젠슨 황 의회 증언을 앞두고 칩 규제 강화 거론",
+    "칩이 중국에 흘러갔다면 통제 강화, 백악관 경제참모 발언",
+    "AI 칩 수출 규제가 엔비디아 사업과 공급망에 변수"
+   ],
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlhqaUJnZndNRG1SaUFjdVRhTEgyU2ZZampZZEU2Smc1RkIxMnVwQk4xRGJsMEhZck54VWtjOXR1VEdwZGp1MlpJbHlnTi1PUTh3NmVHZkFxeG0yaEhfaWtNX0xrdF9KZlpqS00xMXJYVUUyU0lyREpRcGo4ZGhCTi1COXhTZVVFWURTaUtTSEFKZmlfYUc4Q2Q4UDNadzV0bU84TWktc1h5NG1TZkoyRkpTT2xnd3VNQ0Q4anJR?oc=5",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [],
+ "weekly_report": null,
+ "shortfall_reason": null
+}

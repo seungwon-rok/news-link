@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-02",
+ "version": 1,
+ "items": [
+  {
+   "category": "M&A",
+   "sector": null,
+   "label": "M&A",
+   "region": "국내",
+   "headline": "유진증권, 다올투자증권 경영권 인수",
+   "lines": [
+    "유진투자증권이 다올투자증권 지분 52.26%를 취득.",
+    "취득금액 약 3,000억원, 2년 내 합병 추진.",
+    "합병 땐 자기자본 15위권, 중소형 증권사 재편 신호."
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447488",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "M&A",
+   "sector": null,
+   "label": "M&A",
+   "region": "국내",
+   "headline": "테슬라·스페이스X 합병, 교환비율 최대 쟁점",
+   "lines": [
+    "테슬라와 스페이스X의 합병 논의가 급물살.",
+    "최대 쟁점은 양사 주식 교환비율.",
+    "교환 방식에 따라 머스크 지배력 변수(해석)."
+   ],
+   "source": "딜사이트",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xQUFjdkduYk5ZZlB1TjdVVEFRMVhPbUNRZjF3cFYwNThmV0RxYmJJR0V2cmtJR1ZyVDhZM3l3NHk3eUJFVmxuX1R3cVp5Y1k?oc=5",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": "딜사이트 9위"
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "美 10년물 5% 돌파, 연준 인상 우려 확산",
+   "lines": [
+    "미 국채 10년물 금리가 5%를 돌파.",
+    "지표 호조·유가 급등·증시 반등이 겹침.",
+    "추가 긴축 우려 확대, 장기금리 부담 지속."
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447532",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "트럼프 행정부, 엔비디아 지분 인수 검토",
+   "lines": [
+    "세마포: 美 행정부가 엔비디아 지분 인수 검토.",
+    "인텔 지분 취득에 이은 사례로 거론.",
+    "AI 랠리 속 정부 개입 변수로 부각."
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447505",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "산업·기업전략",
+   "sector": null,
+   "label": "산업, 기업전략",
+   "region": "국내",
+   "headline": "통합 대한항공 효과, 한진칼 등급 상향",
+   "lines": [
+    "나신평이 대한항공·한진칼·한진 신용등급 상향.",
+    "'통합 대한항공' 효과가 평가에 반영됐다는 보도.",
+    "항공 통합 후 재무 안정성 개선 신호(해석)."
+   ],
+   "source": "인베스트조선",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXgtYjhxOWZpNUxGV1Q0aU1fMkJNQS00OUN3V0w0VEVNR3lJVHVPcnVVWXlibDYyRmFQTlBGbWFsb0duMTlzUm40VEg1NEt1YlFiZFJUT3F6bllkaTY3SzBwelhRU1lwZWx0VzdnT1JMZk5zc2tQTU1Ld2ZDXzlkeWp3Yw?oc=5",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": "인베스트조선 3위"
+  },
+  {
+   "category": "산업·기업전략",
+   "sector": null,
+   "label": "산업, 기업전략",
+   "region": "국내",
+   "headline": "크래프톤, AI 데이터센터·GPU에 5천억 투입",
+   "lines": [
+    "크래프톤이 AI 신사업에 5,270억원 투자 결정.",
+    "DC 자회사에 2,500억, GPU 확보에 2,770억원.",
+    "게임사의 AI 인프라 사업 진출 본격화."
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447483",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "해외",
+   "headline": "유로존 11월 물가 3.7%…둔화에도 인상 유력",
+   "lines": [
+    "유로존 11월 인플레이션이 3.7%로 둔화.",
+    "그래도 12월 ECB 금리 인상 가능성은 여전.",
+    "제조업 PMI는 53.0으로 54개월 만의 최고."
+   ],
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORlp2dklIMy1HaEpkcnFpN0kwbjJpTThHUnVWdWxGRW9OU0t4WFFzQ3g3ZjdsNzRBcnBTWEJ0cldyZGhtV09VeTVhT293ODlVbUh2WXRpTzlKQ0tVM1JSbENtWmpCM2t3blJkOWNXUDRrRGtRbTNiOU1ydWdxTWt6c3c1UTM?oc=5",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 5,
+   "popular": ""
+  },
+  {
+   "category": "산업·기업전략",
+   "sector": null,
+   "label": "산업, 기업전략",
+   "region": "해외",
+   "headline": "포드, 독일 승용차 생산 100년 만에 종료",
+   "lines": [
+    "포드가 독일 내 승용차 생산을 종료한다.",
+    "쾰른 공장 생산은 2028년 중반 중단(로이터).",
+    "유럽 완성차 생산기지 재편 가속을 시사."
+   ],
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGxTVWZNcFFjbnJCWWlZdjlYMEVqNTJsOXlCM2hTcEw3alhzZ3VCQ1kxYlcwZ1YxSktmUXFlY3p1dEl0SEdKN3hUSU9BQURPTVJCb2NnazNwZk5QZHd1ZEhpOEgxOXVmdGludTRwWkJBQnNEX0VwRHBqeURJOGxLeDRkWHM?oc=5",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
