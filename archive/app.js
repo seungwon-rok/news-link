@@ -23,6 +23,7 @@
     var q = esc(state.q).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     return t.replace(new RegExp(q, "gi"), function (m) { return "<mark>" + m + "</mark>"; });
   }
+  function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? esc(u) : "#"; }
   function fmtDate(d, long) {
     var p = d.split("-"), dt = new Date(+p[0], +p[1] - 1, +p[2]);
     return long ? "<b>" + (+p[1]) + "월 " + (+p[2]) + "일</b> " + WEEK[dt.getDay()] + "요일"
@@ -98,7 +99,7 @@
     var label = it.label || catLabel(it.category);
     return '<li class="entry" style="--c:' + catColor(it.category) + '">' +
       '<p class="tag">' + esc(label) + (date ? '<span class="date">' + fmtDate(date) + "</span>" : "") + "</p>" +
-      '<h3><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + hl(it.headline) + "</a></h3>" +
+      '<h3><a href="' + safeUrl(it.url) + '" target="_blank" rel="noopener">' + hl(it.headline) + "</a></h3>" +
       "<ul>" + it.lines.map(function (l) { return "<li>" + hl(l) + "</li>"; }).join("") + "</ul>" +
       '<div class="meta"><span>' + hl(it.source) + "</span>" +
       (it.coverage > 1 ? "<span>보도 매체 " + it.coverage + "곳</span>" : "") +
@@ -118,7 +119,7 @@
     html += '<div class="side">';
     if (day.blog_posts && day.blog_posts.length) {
       html += "<h2>메르의 블로그 새 글</h2><ul class=\"blog\">" + day.blog_posts.map(function (p) {
-        return '<li><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.title) + '</a><span class="time">' +
+        return '<li><a href="' + safeUrl(p.url) + '" target="_blank" rel="noopener">' + esc(p.title) + '</a><span class="time">' +
           esc((p.published_kst || "").slice(5)) + "</span></li>";
       }).join("") + "</ul>";
     }
@@ -129,7 +130,7 @@
         html += '<p class="empty">추천 리포트 없음: ' + esc(r.none_reason) + "</p>";
       } else {
         html += '<article class="report"><p class="who">' + esc(r.broker) + ", " + esc(r.date) + "</p>" +
-          '<h3><a href="' + esc(r.pdf_url) + '" target="_blank" rel="noopener">' + esc(r.company) + ": " + esc(r.title) + "</a></h3>" +
+          '<h3><a href="' + safeUrl(r.pdf_url) + '" target="_blank" rel="noopener">' + esc(r.company) + ": " + esc(r.title) + "</a></h3>" +
           '<p class="why">이번 주 이슈: ' + esc(r.issue) + (r.issue_basis ? " (" + esc(r.issue_basis) + ")" : "") + "</p>" +
           "<ul>" + (r.long_summary || r.lines).map(function (l) { return "<li>" + esc(l) + "</li>"; }).join("") + "</ul></article>";
       }
