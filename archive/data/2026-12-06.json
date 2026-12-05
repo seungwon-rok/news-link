@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-06",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "솔리다임, 뉴욕 59조 낸드 공장 철회",
+   "lines": [
+    "SK하이닉스 자회사 솔리다임이 450억달러 규모 뉴욕 낸드 공장 계획 백지화함",
+    "낸드 업황 둔화와 다롄 공장 미국산 장비 반입 승인 협상 난항이 배경임",
+    "대중 수출통제가 미국 내 투자까지 좌우하는 구조로 굳어질 신호임"
+   ],
+   "source": "지디넷코리아",
+   "url": "https://zdnet.co.kr/view/?no=20261205120307",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "전자, 디스플레이",
+   "label": "산업/전자, 디스플레이",
+   "region": "국내",
+   "headline": "삼성전자, 모덱서스 20조 인수 임박",
+   "lines": [
+    "삼성전자가 미국 냉각업체 모덱서스를 150억달러 전액 현금 인수 막바지 협상 중",
+    "성사 시 2017년 하만(80억달러)을 넘는 역대 최대 M&A임",
+    "메모리 중심에서 AI 데이터센터 열관리 인프라로 사업 확장 시도로 해석됨"
+   ],
+   "source": "지디넷코리아",
+   "url": "https://zdnet.co.kr/view/?no=20261205163358",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "2차전지",
+   "label": "산업/2차전지",
+   "region": "국내",
+   "headline": "전기차 배터리 구독제, 내년 1월 실증",
+   "lines": [
+    "정부가 내년 1월 국산 전기차 2000대 대상 2년간 배터리 리스 실증 착수함",
+    "배터리값을 분리해 구매 목돈을 최대 40% 줄이는 구조임",
+    "잔존 수명 진단과 가격 산정이 K배터리의 새 수익원이 될 전망임"
+   ],
+   "source": "블로터",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=680515",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "오픈AI 매출 정체에 코스피 5% 급락",
+   "lines": [
+    "WSJ 보도로 오픈AI 연환산 매출 500억달러가 두 달간 정체, 4분기 목표 20% 하회함",
+    "장중 3% 가까이 오르던 코스피가 5% 넘게 하락 마감, 반도체 대형주 매도 확대됨",
+    "AI 투자 지속 가능성 우려가 지수 변동성의 핵심 변수로 부상한 것으로 해석됨"
+   ],
+   "source": "전자신문",
+   "url": "https://www.etnews.com/20261205000042",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "연준, 이달 이어 내년 3월까지 인상 전망",
+   "lines": [
+    "FOMC 8~9일 0.25%p 인상 확률 95.6%, 금리 3.75~4.00%에서 4.00~4.25%로 상향 전망임",
+    "내년 1월 추가 인상 확률 68%, 3월 4.25%대 이상 90% 반영함",
+    "고용 부진에도 긴축 지속 시 원화와 증시 변동성 확대 소지 있음"
+   ],
+   "source": "머니투데이",
+   "url": "https://www.mt.co.kr/world/2026/12/06/2026120607263560083",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "일론 머스크의 뇌 임플란트, 뉴럴링크 근황",
+   "url": "https://blog.naver.com/ranto28/224504751534",
+   "published_kst": "2026-12-05 07:49"
+  },
+  {
+   "title": "아파트 관리비의 숨겨진 폭탄, 지하주차장 (feat 아파트 이야기 7)",
+   "url": "https://blog.naver.com/ranto28/224505110422",
+   "published_kst": "2026-12-06 00:10"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
