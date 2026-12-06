@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-07",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "SK하이닉스, 24GB 모바일 D램 내년 생산 중단",
+   "lines": [
+    "24GB LPDDR5X 내년 미생산, 수요 많은 12~16GB로 집중함",
+    "D램 가격 급등에 폰 업체 고용량 수요 줄고 아마존은 HBM 대신 SRAM 가속기 공개함",
+    "메모리 공급난이 제품 사양 조정으로 번지는 신호로 해석됨"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12227327",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "전자, 디스플레이",
+   "label": "산업/전자, 디스플레이",
+   "region": "국내",
+   "headline": "삼성전자, 美 데이터센터 냉각업체 인수 협상",
+   "lines": [
+    "모덱서스 솔루션스 인수 막바지, 이르면 다음 주 발표 가능함",
+    "3분기 데이터센터 매출 4억3970만달러로 95% 증가함",
+    "플랙트 인수에 이어 AI 인프라 냉각으로 확장하는 행보로 해석됨"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/world/12227043",
+   "relaxed": [
+    "reaction"
+   ],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "화학, 철강, 소재",
+   "label": "산업/화학, 철강, 소재",
+   "region": "국내",
+   "headline": "여수 석화 재편, 이달 이사회로 통합법인 추진",
+   "lines": [
+    "롯데케미칼 NCC 분할 후 여천NCC와 통합, 내년 4월 출범 목표임",
+    "한화솔루션, DL케미칼 유상증자 5450억원 등 2532억원 투자 예정임",
+    "울산은 최종 합의 못해 지역별 재편 속도 차이 예상됨"
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612061304220721",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "美 5개 거래소 23시간 거래 개시",
+   "lines": [
+    "한국시간 7일 오전 11시부터 나스닥 등 5곳 야간 거래 시작함",
+    "낮에도 정규 거래소 호가 통합 제공, ATS 쏠림 분산 전망임",
+    "야간 유동성 부족에 따른 호가 차이 부담 가능성 있음"
+   ],
+   "source": "매일경제 증권",
+   "url": "https://www.mk.co.kr/news/stock/12227299",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "내년 韓 성장률, 한은 4.1% vs 노무라 2.9%",
+   "lines": [
+    "한은 2.9%에서 4.1%로 상향, KDI 3.9%, 바클레이스 3.4%임",
+    "노무라는 민간소비가 내년 1.5%로 둔화한다고 봄",
+    "반도체 낙수효과의 소비 확산이 성장 변수로 해석됨"
+   ],
+   "source": "매일경제 경제",
+   "url": "https://www.mk.co.kr/news/economy/12227356",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "12월에 가성비 극강이 되는 것은? (feat 주말에 뭐먹지)",
+   "url": "https://blog.naver.com/ranto28/224505759730",
+   "published_kst": "2026-12-06 09:26"
+  },
+  {
+   "title": "앤트로픽과 오픈AI가 공동성명을 낸 이유. 내 은행앱은 괜찮을까?",
+   "url": "https://blog.naver.com/ranto28/224506161916",
+   "published_kst": "2026-12-07 00:10"
+  },
+  {
+   "title": "오픈AI에 무슨 일이 생긴 걸까?",
+   "url": "https://blog.naver.com/ranto28/224506722778",
+   "published_kst": "2026-12-07 07:24"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
