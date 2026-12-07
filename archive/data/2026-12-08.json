@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-08",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "中 CXMT, HBM3E 양산 시작",
+   "lines": [
+    "CXMT가 지난달 HBM3E 양산 돌입, 초기 수율 40%로 예상 20~30% 상회함",
+    "내년 2분기 수율 50~70% 목표",
+    "중국 HBM 추격이 한국 메모리 업계 경쟁 변수임"
+   ],
+   "source": "한국경제 경제",
+   "url": "https://www.hankyung.com/article/2026120749411",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "2차전지",
+   "label": "산업/2차전지",
+   "region": "국내",
+   "headline": "LG엔솔, 사이버공격에 전 공장 가동 중단",
+   "lines": [
+    "랜섬웨어 추정 공격에 15개 공장 32시간 멈춤, 10곳 재가동함",
+    "기술 탈취나 제어권 상실 등 직접 피해는 없다고 밝힘",
+    "제조업 사이버 보안이 공급망 리스크로 부상하는 계기임"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261207138751003",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "금융",
+   "label": "산업/금융",
+   "region": "국내",
+   "headline": "자대위, 의무공개매수 50%+1주안 제동",
+   "lines": [
+    "유진證 다올證 인수에서 대주주 프리미엄 309% 지적함",
+    "50%+1주 방식은 소액주주 공개매수 의무 없는 구조라 보완 검토",
+    "안분비례 도입 시 M&A 지배구조 규율 변화 전망임"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261207151100002",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "테슬라 합병 무산에 美 기술주 급락",
+   "lines": [
+    "테슬라 스페이스X 합병 무산, 엔비디아 보고서 제출 연기로 나스닥 1.5% 하락함",
+    "Fed 0.25%p 인상 전망에 자금조달과 설비투자 둔화 우려 확산",
+    "AI 투자심리 위축이 국내 반도체주에도 부담임"
+   ],
+   "source": "한국경제 증권",
+   "url": "https://www.hankyung.com/article/202612085257i",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "원/달러 1,314원, 2년 2개월 만에 최저",
+   "lines": [
+    "美 11월 고용 6천명 감소에 연준 빅스텝 우려 축소, 환율 8.3원 하락함",
+    "반도체 수출업체 달러 매도도 하방 압력",
+    "FOMC 인상 폭과 발언 수위가 원화 강세 지속 변수임"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261207127400002",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "SK하이닉스가 미국 공장을 포기한 비밀 (feat 삼성전자)",
+   "url": "https://blog.naver.com/ranto28/224507167574",
+   "published_kst": "2026-12-08 00:10"
+  },
+  {
+   "title": "테슬라와 스페이스X의 합병이 무산된 비밀",
+   "url": "https://blog.naver.com/ranto28/224507926110",
+   "published_kst": "2026-12-08 07:20"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
