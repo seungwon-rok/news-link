@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-09",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "로봇, 자동화",
+   "label": "산업/로봇, 자동화",
+   "region": "국내",
+   "headline": "삼성 휴머노이드 참전, 로봇 부품사 쟁탈전",
+   "lines": [
+    "삼성전자와 LG전자가 현대차 협력 부품사에 공급 협의 제안함",
+    "일부는 독점 공급 논의, 삼성은 내년 1월 CES에서 자체 휴머노이드 공개 예정",
+    "양산 구체화 시 독점 요구와 M&A로 로봇 공급망 재편 가능성 시사함"
+   ],
+   "source": "한국경제 경제",
+   "url": "https://www.hankyung.com/article/2026120874641",
+   "relaxed": [
+    "reaction"
+   ],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "2차전지",
+   "label": "산업/2차전지",
+   "region": "국내",
+   "headline": "LG엔솔, 해킹 중단 15곳 중 13곳 재가동",
+   "lines": [
+    "랜섬웨어 추정 공격으로 6개국 15개 공장 중단, 49시간 만에 13곳 재가동함",
+    "증권가는 매출 차질 최대 3000억원 관측, 전체 정상화는 9일 오전 전망",
+    "제조업 사이버 리스크가 배터리 공급망 안정성의 변수로 부상한 사례임"
+   ],
+   "source": "서울경제",
+   "url": "https://www.sedaily.com/article/20123980",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "조선, 방산, 기계",
+   "label": "산업/조선, 방산, 기계",
+   "region": "국내",
+   "headline": "아람코, LNG선 4척 韓 건조선 우선 검토",
+   "lines": [
+    "2029년 인도 LNG선 4척을 15~20년 장기 용선하며 한국 건조선 선호",
+    "미국의 대중국 선박 수수료 유예가 내년 1월 9일까지로, 정책 변동 대비",
+    "중국산 낙인 리스크가 K조선 수주 경쟁력으로 작용할 신호임"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12229052",
+   "relaxed": [
+    "reaction"
+   ],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "코스피 2% 반등, 하이닉스 자사주 매입 견인",
+   "lines": [
+    "코스피 5,328.41 마감, 코스닥은 3.15% 상승함",
+    "외국인 1조65억원 순매도, 기관 3083억원 순매수",
+    "SK하이닉스 일 자사주 매수 70만주로 확대, 기타법인 9142억원 순매수 주도",
+    "수급 변동성 속 기업 자사주 매입이 지수 하방을 지지하는 구조임"
+   ],
+   "source": "연합뉴스 마켓",
+   "url": "https://www.yna.co.kr/view/AKR20261208136551008",
+   "relaxed": [
+    "reaction"
+   ],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "10월 경상흑자 503.6억달러, 올해 5000억 전망",
+   "lines": [
+    "10월 경상수지 503.6억달러 흑자, 역대 2위이며 전년 대비 6.7배임",
+    "반도체 수출 567억달러로 257.5% 급증, 1~10월 누적 3910억달러",
+    "반도체 쏠림이 성장과 환율의 동시 변수로 작용할 전망임"
+   ],
+   "source": "매일경제 경제",
+   "url": "https://www.mk.co.kr/news/economy/12229146",
+   "relaxed": [
+    "reaction"
+   ],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "한국인은 왜 약을 사러 일본까지 가게 됐을까?",
+   "url": "https://blog.naver.com/ranto28/224508676091",
+   "published_kst": "2026-12-09 00:10"
+  },
+  {
+   "title": "미국 국채가 돌아왔다. 한 달 만에 달라진 분위기",
+   "url": "https://blog.naver.com/ranto28/224509383397",
+   "published_kst": "2026-12-09 07:20"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
