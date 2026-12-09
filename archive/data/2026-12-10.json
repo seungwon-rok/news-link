@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-10",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "美 반도체 수출통제 3법, 국방수권법 반영",
+   "lines": [
+    "최첨단 AI칩 대중 수출 최소 18개월 차단, 장비 통제 확대함",
+    "삼성, SK하이닉스 중국 내 기존 공장은 신규 장비 통제 제외됨",
+    "법안 확정 전이나 중국 의존 메모리 업체의 규제 리스크 일부 완화 전망임"
+   ],
+   "source": "연합뉴스 마켓",
+   "url": "https://www.yna.co.kr/view/AKR20261209118500009",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "전자, 디스플레이",
+   "label": "산업/전자, 디스플레이",
+   "region": "국내",
+   "headline": "삼성전자, 모덱서스 19조원에 인수",
+   "lines": [
+    "미 데이터센터 냉각업체 모덱서스 지분 100%를 145억달러에 현금 인수함",
+    "역대 최대 M&A이며 AI 냉각 시장은 2030년 590억달러 전망임",
+    "하만에 이어 공조를 신성장축으로 키우는 포트폴리오 재편 신호임"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12230247",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "조선, 방산, 기계",
+   "label": "산업/조선, 방산, 기계",
+   "region": "국내",
+   "headline": "한화오션, LNG선 10척 3.2조 수주",
+   "lines": [
+    "미주 선주와 LNG선 10척 계약, 2031년 5월까지 인도함",
+    "창사 이래 상선 단일계약 최대이며 올해 수주 약 110억달러임",
+    "미중 갈등 속 선주 발주 다변화가 K조선 고부가 수주에 유리하다는 해석임"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12230118",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": "매일경제 17위"
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "코스피 1.27% 하락한 5,260 마감",
+   "lines": [
+    "외국인 9,234억원, 기관 3,722억원 순매도하며 지수 하락함",
+    "FOMC와 AI 투자 심리 약화 경계로 삼전, 닉스 급락함",
+    "금리 결정 이벤트에 외국인 수급이 방향을 좌우하는 국면임"
+   ],
+   "source": "연합뉴스 마켓",
+   "url": "https://www.yna.co.kr/view/AKR20261209134351008",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "연준, 금리 4.0~4.25%로 인상, 내년 2회 시사",
+   "lines": [
+    "FOMC 만장일치 25bp 인상, 18명 중 17명이 내년 추가 인상 전망함",
+    "점도표 중간값 4.6%로 상향, 근원 PCE 3.3%로 물가 부담 지속됨",
+    "한미 금리차 1%p 재확대로 한은 긴축과 환율 부담 커질 전망임"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448845",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "한국과 미국의 퇴직연금이 움직이기 시작하나?",
+   "url": "https://blog.naver.com/ranto28/224510082754",
+   "published_kst": "2026-12-10 00:10"
+  },
+  {
+   "title": "연준과 워시의 매파본능이 나왔다 (feat 점도표와 중립금리)",
+   "url": "https://blog.naver.com/ranto28/224510675510",
+   "published_kst": "2026-12-10 06:45"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
