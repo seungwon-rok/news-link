@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-13",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "엔비디아, AI 서버 판매 대신 임대 전환",
+   "lines": [
+    "베라 루빈부터 지역 클라우드에 시스템 소유권 유지한 채 공급함",
+    "중국 밀반출 차단 목적, 정기 현장 점검과 위치 확인 SW 적용함",
+    "판매 중심 수익이 임대 구조로 바뀔 수 있다는 해석임"
+   ],
+   "source": "디일렉",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66735",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "AI, 소프트웨어",
+   "label": "산업/AI, 소프트웨어",
+   "region": "국내",
+   "headline": "오픈AI, 24시간 작업 GPT-6.3 아스트라 공개",
+   "lines": [
+    "영상과 소리를 함께 이해, Terminal-Bench 4.1 최고 성능 기록함",
+    "Vals Index v2.3 71.7%로 전문 업무 종합 1위",
+    "장기 자율 작업 중심으로 AI 에이전트 경쟁 심화 신호임"
+   ],
+   "source": "전자신문",
+   "url": "https://www.etnews.com/20261212000014",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "항공, 해운, 물류",
+   "label": "산업/항공, 해운, 물류",
+   "region": "국내",
+   "headline": "17일 통합 대한항공 출범, 매출 23조",
+   "lines": [
+    "항공기 230대, 여객 글로벌 15위 화물 5위권 진입함",
+    "연 3천억원 시너지 기대, 아시아나 부채 11조원은 부담",
+    "국내 FSC 독점 구조로 소비자 선택권 우려도 제기됨"
+   ],
+   "source": "연합뉴스 산업",
+   "url": "https://www.yna.co.kr/view/AKR20261211174100003",
+   "relaxed": [
+    "reaction"
+   ],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "코스피 5,064 마감, AI 자금조달 우려에 급락",
+   "lines": [
+    "11일 코스피 5.36% 급락, 매도 사이드카 발동함",
+    "외국인 2조6천918억원 순매도, SK하이닉스 8.12% 하락함",
+    "오라클, 마이크론 실적이 AI 투자심리 분기점이 될 전망임"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261212029000008",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "연준 월러, 쿡 추가 금리 인상 필요 시사",
+   "lines": [
+    "월러는 12월 25bp 인상 찬성, 1월에도 올리면 빅스텝 효과라 밝힘",
+    "쿡은 2~3회 추가 인상 필요하다고 강조함",
+    "긴축 장기화 가능성에 위험자산 변동성 부담으로 해석됨"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449280",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "네타냐후의 역전과 아이젠코트 재역전, 흥미로운 이스라엘 총리선출",
+   "url": "https://blog.naver.com/ranto28/224513205608",
+   "published_kst": "2026-12-12 08:11"
+  },
+  {
+   "title": "2027년, 전월세시장은 괜찮을까?",
+   "url": "https://blog.naver.com/ranto28/224513594931",
+   "published_kst": "2026-12-13 00:10"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
