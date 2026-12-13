@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-14",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "삼성 HBM 점유율 35%, SK와 격차 9%p",
+   "lines": [
+    "3분기 HBM 점유율 SK하이닉스 44%, 삼성 35%, 마이크론 21%",
+    "격차는 1년 새 33%p에서 9%p로 축소됨",
+    "내년 HBM4 매출 두 자릿수 비중 전망, 삼성 점유율 추가 상승 가능성 시사함"
+   ],
+   "source": "연합뉴스 산업",
+   "url": "https://www.yna.co.kr/view/AKR20261213029200003",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 6,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "AI, 소프트웨어",
+   "label": "산업/AI, 소프트웨어",
+   "region": "국내",
+   "headline": "오픈AI, 내년 상반기 IPO 추진",
+   "lines": [
+    "연초 목표로 상장 준비를 업계에 통지함",
+    "4분기 기업 대상 매출 목표 42% 미달, 1.25조달러 가치 입증이 과제임",
+    "앤트로픽 상장 후 주가 흐름이 AI 기업 자금조달 환경을 가를 변수로 해석됨"
+   ],
+   "source": "연합뉴스 마켓",
+   "url": "https://www.yna.co.kr/view/AKR20261213009000091",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "에너지",
+   "label": "산업/에너지",
+   "region": "국내",
+   "headline": "1.3GW LNG 열병합 신설 입찰 착수",
+   "lines": [
+    "11차 전기본 LNG 열병합 2.2GW 중 시범 0.9GW 제외한 1.3GW 입찰함",
+    "이달 설명회, 내달 공고 예정이며 반도체업계 전력, 열 수요 확대가 배경임",
+    "탈탄소 논란 속 용량시장 경쟁 구도가 발전 투자 환경 변수로 작용할 전망임"
+   ],
+   "source": "연합뉴스 산업",
+   "url": "https://www.yna.co.kr/view/AKR20261212030300530",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "외국인 1.8조 매도, 삼전닉스 시총 비중 최저",
+   "lines": [
+    "11일 외국인 SK하이닉스, 삼성전자 합산 1조8452억원 순매도함",
+    "두 종목 코스피 시총 비중 44.58%로 7개월 만에 최저임",
+    "AI 데이터센터 투자 지연 우려와 Fed 긴축 기조가 수급 부담 요인으로 해석됨"
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612140628015682",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "야간 외환거래 인센티브 검토",
+   "lines": [
+    "재경부, 글로벌 투자자 협의체서 야간 외환거래 인센티브 검토 밝힘",
+    "원화 현금계좌 없는 해외 주식투자 실거래 테스트 추진함",
+    "외환 접근성 개선으로 외국인 자금 유입 기반 확대 의도로 해석됨"
+   ],
+   "source": "뉴스핌 경제",
+   "url": "http://www.newspim.com/news/view/20261213000056",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "제주도 귤 이야기 (feat 천혜향, 만다린, 황금향, 레드향, 조생)",
+   "url": "https://blog.naver.com/ranto28/224514164257",
+   "published_kst": "2026-12-13 09:09"
+  },
+  {
+   "title": "이번주 국장에 체크해야 할 한가지가 있다면?",
+   "url": "https://blog.naver.com/ranto28/224514578748",
+   "published_kst": "2026-12-14 00:10"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
