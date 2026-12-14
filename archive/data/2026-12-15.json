@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-15",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "삼성전자, 리벨리온에 2억달러 투자 검토",
+   "lines": [
+    "삼성카탈리스트펀드 통해 제3자배정 유증 참여 거론, 지분 5~6%",
+    "리벨리온 기업가치 약 5조원, 4나노 공정과 HBM3E 협력 중",
+    "파운드리, 메모리, 패키징 턴키 전략의 자본 결합 시도로 해석됨"
+   ],
+   "source": "디일렉",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66770",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 6,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "자동차, 모빌리티",
+   "label": "산업/자동차, 모빌리티",
+   "region": "국내",
+   "headline": "현대차기아, 전기차 세액공제 혜택 소비자에 환원",
+   "lines": [
+    "내년 전기차 국내생산세액공제 시행 맞춰 구매 부담 경감 추진",
+    "정부, 8조5천억원 규모 상생 프로그램 이행 당부",
+    "중국산 대응해 국내 생산 원가 경쟁력 확보 시도로 해석됨"
+   ],
+   "source": "비즈워치",
+   "url": "https://news.bizwatch.co.kr/article/industry/2026/12/14/0004/",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 6,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "소비재, 유통, 식품",
+   "label": "산업/소비재, 유통, 식품",
+   "region": "국내",
+   "headline": "현대홈쇼핑, 인적분할로 지주사 신설",
+   "lines": [
+    "14일 분할 완료, 신설 현대홈쇼핑지주 자산 1조2251억원",
+    "신설법인 지분 전량 현대지에프홀딩스에 배정, 합병만 남음",
+    "현대백화점그룹 지배구조 단순화 마무리 단계 진입 신호임"
+   ],
+   "source": "딜사이트",
+   "url": "https://dealsite.co.kr/articles/174645",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "코스피 1.3% 반등, 외국인 7거래일 순매도",
+   "lines": [
+    "코스피 5131.24 마감, 코스닥은 3.71% 상승함",
+    "외국인 1조720억원 순매도, 7거래일 누적 8조8778억원",
+    "오라클 실적 앞둔 경계로 상승폭 축소, 반등 탄력 제한적임"
+   ],
+   "source": "한국경제 증권",
+   "url": "https://www.hankyung.com/article/2026121488546",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "11월 수입물가 4.1%↓, 두 달 연속 하락",
+   "lines": [
+    "두바이유 월평균 17.9% 급락 영향, 수출물가도 1.5% 하락함",
+    "반도체 호조로 수출물량 45% 늘며 역대 최대 증가율 기록",
+    "유가 안정은 물가 부담 완화 요인이나 반도체 의존은 심화됨"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261214166200002",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 7,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "피클 이야기",
+   "url": "https://blog.naver.com/ranto28/224515194749",
+   "published_kst": "2026-12-14 11:00"
+  },
+  {
+   "title": "[2026 마이 블로그 리포트] 데이터로 엮어보는 내 블로그 책",
+   "url": "https://blog.naver.com/ranto28/224515896745",
+   "published_kst": "2026-12-14 17:45"
+  },
+  {
+   "title": "연준이 다시 돈을 푸는 이유가 뭘까? (feat 유동성, RMP)",
+   "url": "https://blog.naver.com/ranto28/224515834052",
+   "published_kst": "2026-12-15 00:10"
+  },
+  {
+   "title": "부산 커피 이야기 (feat 마리포사,모모스, 가미)",
+   "url": "https://blog.naver.com/ranto28/224516417282",
+   "published_kst": "2026-12-15 07:30"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
