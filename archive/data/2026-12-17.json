@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-17",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "삼성전자, 美 텍사스 투자 1330억달러로 확대",
+   "lines": [
+    "기존 370억달러에 960억달러 추가, 2나노 이하 팹 3곳 신설함",
+    "HBM용 베이스 다이 생산도 공식화함",
+    "파운드리와 HBM 모두 미국 현지 생산 체제 구축 신호임"
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612170122219379",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "에너지",
+   "label": "산업/에너지",
+   "region": "국내",
+   "headline": "정부, 2040년까지 석탄발전 51기 폐지",
+   "lines": [
+    "60기 중 51기 폐지, 최대 9기는 안보전원으로 유지함",
+    "2033~2037년 16기는 LNG와 ESS 등으로 전환 추진함",
+    "LNG, 저장장치 등 대체전원 투자 확대 요인임"
+   ],
+   "source": "뉴스핌 경제",
+   "url": "http://www.newspim.com/news/view/20261216000753",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "항공, 해운, 물류",
+   "label": "산업/항공, 해운, 물류",
+   "region": "국내",
+   "headline": "통합 대한항공 출범, 매출 23조 메가캐리어",
+   "lines": [
+    "아시아나 통합 마무리, 항공기 230대로 126개 도시 연결함",
+    "정책자금 3조6000억원 전액 상환, 슬롯 이전과 화물기 매각 이행함",
+    "국내 유일 대형항공사 체제로 독과점 관리가 과제임"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12236210",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "외국인 반도체 2.5조 매도, ETF는 순매수",
+   "lines": [
+    "외국인이 14~15일 삼성전자 1조7436억원, SK하이닉스 7343억원 순매도함",
+    "같은 기간 SK하이닉스 레버리지 ETF 537억원 등 순매수함",
+    "현물 이탈 속 저가매수와 차익거래 혼재 흐름임"
+   ],
+   "source": "연합뉴스 마켓",
+   "url": "https://www.yna.co.kr/view/AKR20261216133100008",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "원/달러 1,350원, 이틀 새 30원 급등",
+   "lines": [
+    "16일 환율 1,350.0원 마감, 한 달여 만에 최고치임",
+    "달러 강세와 외국인 주식 순매도, 수출업체 달러 매도 둔화 영향임",
+    "연준 긴축 경계 속 환율 변동성 확대 전망임"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261216140500002",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "일본이 미국 핵무기 반입을 허용하려는 비밀",
+   "url": "https://blog.naver.com/ranto28/224518402497",
+   "published_kst": "2026-12-16 08:40"
+  },
+  {
+   "title": "한국에 장단기 금리역전이 일어났다. 이유가 뭐고 영향은 어떨까?",
+   "url": "https://blog.naver.com/ranto28/224518970200",
+   "published_kst": "2026-12-17 00:10"
+  },
+  {
+   "title": "생산자물가(PPI)도 한번 뜯어보자",
+   "url": "https://blog.naver.com/ranto28/224519716372",
+   "published_kst": "2026-12-17 07:20"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
