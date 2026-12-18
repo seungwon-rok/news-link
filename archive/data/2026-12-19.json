@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-19",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "삼성전자, D램 매출 1위 1년 만에 탈환",
+   "lines": [
+    "올해 D램 점유율 삼성 38%, SK하이닉스 28%, 마이크론 22% 전망임",
+    "범용 D램 가격이 HBM보다 높아져 생산능력 큰 삼성이 유리했음",
+    "창신메모리 9%로 약진, 메모리 주도권 경쟁 다변화 신호임"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12238061",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 5,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "자동차, 모빌리티",
+   "label": "산업/자동차, 모빌리티",
+   "region": "국내",
+   "headline": "현대모비스, 1.6조 매수청구에도 램프 분할 강행",
+   "lines": [
+    "매수청구 1조6000억원으로 철회 기준 2300억원의 7배였으나 분할 유지함",
+    "매입 자사주 대부분 내년 소각, 램프사업은 OP모빌리티에 매각 추진함",
+    "전동화, SDV, 로보틱스 중심 포트폴리오 재편 가속 전망임"
+   ],
+   "source": "매일경제 증권",
+   "url": "https://www.mk.co.kr/news/business/12238072",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": "매일경제 20위"
+  },
+  {
+   "category": "산업",
+   "sector": "소비재, 유통, 식품",
+   "label": "산업/소비재, 유통, 식품",
+   "region": "국내",
+   "headline": "F&F, 테일러메이드 인수 대신 투자금 회수",
+   "lines": [
+    "3조8000억원 매각에 우선매수권 불행사, 투자원가는 5537억원임",
+    "회수액 1조원 상회 전망, 센트로이드는 엔트라다 컨소시엄에 매각함",
+    "확보 재원은 신규 브랜드와 해외 확대 투자로 향할 전망임"
+   ],
+   "source": "블로터",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=681809",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 5,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "코스피 0.06% 하락 5150, 외국인 6043억 순매도",
+   "lines": [
+    "기관이 5727억원 순매수해 낙폭을 제한함",
+    "마이크론 실적 후 반도체가 숨 고르며 조선, 자동차, 건설로 순환매 이어짐",
+    "외국인 매도 지속 속 비반도체 업종 순환매 장세 전망임"
+   ],
+   "source": "뉴스핌 증권",
+   "url": "http://www.newspim.com/news/view/20261218000950",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "일본은행 기준금리 1.5%로 인상, 37년 만에 연 3회",
+   "lines": [
+    "정책금리 1.25%에서 1.5%로 0.25%p 올려 1995년 이후 최고임",
+    "우에다 총재는 금융환경이 완화적이라며 인상 기조 지속 시사함",
+    "미국, 유로존 동반 인상으로 글로벌 재긴축 장기화 신호임"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261218084753073",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "이번주 국장에체크해야 할 한가지가 있다면? A/S",
+   "url": "https://blog.naver.com/ranto28/224521205606",
+   "published_kst": "2026-12-18 08:53"
+  },
+  {
+   "title": "치매에 획기적 치료법이?",
+   "url": "https://blog.naver.com/ranto28/224521316928",
+   "published_kst": "2026-12-19 00:10"
+  }
+ ],
+ "weekly_report": {
+  "company": "삼성전자",
+  "broker": "DS투자증권",
+  "title": "4Q26 Pre: 스팟 가격 너머의 투자포인트",
+  "date": "2026-12-17",
+  "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20261217_company_28751000.pdf",
+  "source": "네이버 증권 리서치",
+  "issue": "삼성전자 美 텍사스 투자 1330억달러 확대",
+  "issue_basis": "12/15, 12/17 이틀 등장, 9개 매체 보도(리벨리온 2억달러 투자 검토 포함)",
+  "lines": [
+   "목표주가 53만원 유지, 4Q 영업이익 124.7조원 전망",
+   "2027년 DRAM 공급 부족 심화로 계약가 하락 우려 제한적",
+   "잔여 주주환원 50~70조원 공개 시 밸류에이션 할인 완화 가능"
+  ],
+  "long_summary": [
+   "투자의견 매수, 목표주가 53만원 유지(현재가 17.4만원, 상승여력 204.6%)",
+   "4분기 연결 매출 215.3조원, 영업이익 124.7조원(OPM 58%) 전망",
+   "2027년 DRAM 공급 부족 심화 예상, 주요 고객사향 물량과 가격이 확정되어 계약가 하락 전환 우려 안 함",
+   "2027년 영업이익 581조원 전망, 환율 가정은 1,370원에서 1,308원으로 하향",
+   "2027년 1월 실적발표에서 잔여 주주환원 50~70조원 집행안 공개 주목, 우선주 활용 시 10~20조원 자사주 매입 가능",
+   "이익 저점의 지속성과 현금창출력이 메모리 밸류에이션 할인 완화 근거가 될 수 있음"
+  ]
+ },
+ "shortfall_reason": null
+}
