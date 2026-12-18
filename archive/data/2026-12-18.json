@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-18",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "마이크론 매출 4.7배, 美 HBM 패키징에 250억달러",
+   "lines": [
+    "분기 매출 636억달러, 매출총이익률 약 87%로 예상치 상회함",
+    "뉴욕주에 미국 첫 HBM 첨단 패키징 시설 건설, 2031년 본격 가동 계획임",
+    "가이던스가 기대에 못 미쳐 시간외 하락, 미국 내 HBM 공급망 경쟁 심화 신호임"
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612180624470818",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "에너지",
+   "label": "산업/에너지",
+   "region": "국내",
+   "headline": "SK이노, 인천석화 50% 비톨에 9185억원 매각",
+   "lines": [
+    "비톨과 50대 50 공동경영, 내년 1분기 거래 마무리 예정임",
+    "SK인천석화는 올 3분기까지 영업이익 1조7392억원, 전년 적자에서 반등함",
+    "비톨 네트워크로 원유 도입선과 수출처 다변화 전망, 정유 구조재편 신호임"
+   ],
+   "source": "연합뉴스 산업",
+   "url": "https://www.yna.co.kr/view/AKR20261217166100003",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "금융",
+   "label": "산업/금융",
+   "region": "국내",
+   "headline": "우리은행도 해킹, 4대 은행 모두 뚫려",
+   "lines": [
+    "우리은행 제휴서비스 시스템 해킹으로 1만4175건 유출, SC제일도 236명 유출됨",
+    "금융위는 22일 5대 지주와 은행 소집해 점검 예정임",
+    "AI 공격 고도화로 은행권 보안투자와 공동대응 체계 재편 압력 커질 전망임"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261217145451002",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "코스피 2.26% 상승, 美 반도체 훈풍에 5153 마감",
+   "lines": [
+    "필라델피아반도체지수 5.99% 급등 영향으로 삼성전자 2.87%, SK하이닉스 4.08% 상승함",
+    "외국인은 10거래일째 순매도, 코스피에서 4826억원 순매도함",
+    "마이크론 실적 이후 반도체 중심 수급 변동성 확대 전망임"
+   ],
+   "source": "매일경제 증권",
+   "url": "https://www.mk.co.kr/news/stock/12237217",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "ECB 올해 세 번째 금리 인상, 예금금리 2.75%",
+   "lines": [
+    "내년 물가 전망 2.5%에서 3.1%로 상향, 2% 복귀는 2029년 2분기로 지연됨",
+    "11월 유로존 물가 3.7%, 에너지 물가 17.9% 급등함",
+    "추가 인상 가능성에 글로벌 긴축 장기화 부담 커질 전망임"
+   ],
+   "source": "아시아경제",
+   "url": "https://view.asiae.co.kr/article/2026121805313655614",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "이번 네 마녀의 날이 특별한 이유(feat 12.18일,앤트로픽,코어위브)",
+   "url": "https://blog.naver.com/ranto28/224520320234",
+   "published_kst": "2026-12-18 00:10"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
