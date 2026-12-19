@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-20",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "삼성전자, 연간 D램 매출 1위 1년 만에 탈환",
+   "lines": [
+    "올해 D램 점유율 삼성 38%, SK하이닉스 28% 전망",
+    "HBM 점유율 격차 33%p에서 9%p로 축소됨",
+    "HBM 우위 기반 SK 독주 구도 약화 신호임"
+   ],
+   "source": "디일렉",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67094",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "자동차, 모빌리티",
+   "label": "산업/자동차, 모빌리티",
+   "region": "국내",
+   "headline": "현대차그룹, 새만금 AI 데이터센터 10조 투자",
+   "lines": [
+    "연초 대비 4조원 이상 확대, GPU 5만장 규모",
+    "산은과 GPU 프로젝트파이낸싱 2.2조원 약정함",
+    "피지컬 AI 학습 인프라가 경쟁력 좌우할 전망"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12238405",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "금융",
+   "label": "산업/금융",
+   "region": "국내",
+   "headline": "BNK금융, 경남, 부산은행 통합 검토 공식화",
+   "lines": [
+    "12월 2일 통합 필요성 검토 공시, 중복 투자 해소 명분",
+    "경남 각계는 2014년 상생협약 위반이라며 반발함",
+    "지방금융 구조조정과 지역 반발 충돌 신호임"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261218074300052",
+   "relaxed": [
+    "reaction"
+   ],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "호실적에도 코스피 5,000선 정체, AI 불안 탓",
+   "lines": [
+    "코스피 18일 5,150.48로 0.06% 하락 마감",
+    "마이크론 호실적에도 시간외 7.1% 하락함",
+    "AI 투자 지속성 의구심이 상승 발목 잡는 구도임"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450441",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": "연합인포맥스 8위"
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "트럼프, 금리 인하로 이자비용 2조달러 절감 주장",
+   "lines": [
+    "세계 최저 금리 요구, 절감분을 국가채무 상환에 쓰자 주장함",
+    "근거와 대상 기간은 제시하지 않음",
+    "연준 독립성 훼손 시 위험 프리미엄 상승 우려임"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450457",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": "연합인포맥스 7위"
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "옛날 망한회사 이야기 (feat 엔비디아, IBM, 코어위브, 아이텔)",
+   "url": "https://blog.naver.com/ranto28/224522492334",
+   "published_kst": "2026-12-19 09:24"
+  },
+  {
+   "title": "주절주절...자본주의와 감자탕 이야기",
+   "url": "https://blog.naver.com/ranto28/224523135039",
+   "published_kst": "2026-12-20 00:10"
+  },
+  {
+   "title": "정년을 65세까지 연장하면 무슨 일이 생길까? (feat. 일본의 경험)",
+   "url": "https://blog.naver.com/ranto28/224522621936",
+   "published_kst": "2026-12-20 07:30"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
