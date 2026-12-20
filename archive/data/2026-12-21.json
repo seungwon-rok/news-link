@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-21",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "美 상원, 中 AI칩 수출통제 패키지 통과",
+   "lines": [
+    "칩 위치추적 의무화 등 3개 법안 만장일치 가결함",
+    "하원도 21일 표결 예상, 동맹국 장비 수출 공조 요구 포함함",
+    "삼성전자, SK 등 국내 소부장에 영향 줄 규제 변수로 해석됨"
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612210529273457",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 5,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "에너지",
+   "label": "산업/에너지",
+   "region": "국내",
+   "headline": "전기요금 연료비 조정단가 상한 2배 검토",
+   "lines": [
+    "정부와 한전, 상한을 kWh당 ±5원에서 ±10원으로 확대 타진함",
+    "전부 적용 시 한전 연 2조5000억원 수입 증가, 4인 가구 월 2095원 부담 늘어남",
+    "한전 부채 210조원 완화와 물가 부담 사이 요금 개편 쟁점으로 해석됨"
+   ],
+   "source": "매일경제 경제",
+   "url": "https://www.mk.co.kr/news/economy/12238765",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "조선, 방산, 기계",
+   "label": "산업/조선, 방산, 기계",
+   "region": "국내",
+   "headline": "HD현대중공업, 캐나다 75조 구축함 사업 참여",
+   "lines": [
+    "어빙조선소, 건조기간 단축 위해 HD현대중공업 참여시킴",
+    "리버급 구축함 15척, 사업비 약 802억캐나다달러(75조원) 규모임",
+    "계약 범위는 미공개, K조선 납기 경쟁력 인정 신호로 해석됨"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12238715",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": "매일경제 12위"
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "외국인 11거래일 연속 순매도, 12조원",
+   "lines": [
+    "4~18일 외국인 유가증권시장 순매도 약 12조1000억원임",
+    "SK하이닉스, 삼성전자가 전체 순매도의 약 72% 차지함",
+    "순매도 4일 연속 둔화, 복귀는 반도체 이익 전망 확인에 달린 것으로 해석됨"
+   ],
+   "source": "전자신문",
+   "url": "https://www.etnews.com/20261220000108",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "한은 \"물가 안정/고물가 경계, 긴축 유지\"",
+   "lines": [
+    "한은 보고서, 현 물가를 안정과 고물가 국면 경계로 진단함",
+    "긴축 유지 시 물가 목표 수렴은 2028년께 전망함",
+    "반도체 호황 여유자금의 가계 유입 시 수요 압력 확대 우려로 해석됨"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261219051900002",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "EU, 틱톡에 3조원 과징금, 다음은 릴스와 유튜브 쇼츠일까?",
+   "url": "https://blog.naver.com/ranto28/224524012665",
+   "published_kst": "2026-12-21 00:10"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
