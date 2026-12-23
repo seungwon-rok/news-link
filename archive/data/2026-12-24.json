@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-24",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "인터넷 플랫폼, 게임, 콘텐츠",
+   "label": "산업/인터넷 플랫폼, 게임, 콘텐츠",
+   "region": "국내",
+   "headline": "카카오엔터, 스토리 사업 픽코마에 매각",
+   "lines": [
+    "웹툰, 웹소설 부문 물적분할 후 신설사 지분 전량을 3100억원에 카카오픽코마에 양도함",
+    "엔터 차입금 9755억원 중 7855억원이 1년 내 만기여서 재무 부담 완화 목적임",
+    "그룹 스토리 사업의 중심이 일본 픽코마로 옮겨가는 재편으로 해석됨"
+   ],
+   "source": "블로터",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682164",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "전자, 디스플레이",
+   "label": "산업/전자, 디스플레이",
+   "region": "국내",
+   "headline": "삼성D, 5200니트 QD-OLED 첫 공개",
+   "lines": [
+    "CES 2027에서 TV용 최대 밝기 5200니트 신제품과 83형 패널 공개함",
+    "나노갭 기술로 발광효율 최대 20% 개선, 2026년형 대비 밝기 16% 향상, 내년 1월 양산함",
+    "초대형, 고휘도로 프리미엄 TV 패널 경쟁 차별화에 나서는 것으로 해석됨"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12241127",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "에너지",
+   "label": "산업/에너지",
+   "region": "국내",
+   "headline": "포스코인터, 인니 안다만 가스전 인수",
+   "lines": [
+    "하버에너지와 3개 광구 지분 매매계약 체결, 인수금액 1억2000만달러(약 1600억원)임",
+    "2개 광구 운영권 확보, 2029년 생산 목표로 PNG 먼저 개발하고 LNG 확장 검토함",
+    "미얀마 가스전 역량을 확장해 해외 가스 사업 수익원을 넓히는 행보로 해석됨"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12241243",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "코스피 5223 마감, 미래기금 투입에 기관 매수",
+   "lines": [
+    "코스피 0.97% 오른 5,223.44, 코스닥 0.50% 내린 740.53에 마감함",
+    "미래대응기금 여유자금 운용 개시로 기관 매수 유입, 장중 5,300선 돌파 후 상승분 일부 반납함",
+    "정책 자금이 수급 버팀목으로 작용한 장세로 해석됨"
+   ],
+   "source": "연합뉴스 마켓",
+   "url": "https://www.yna.co.kr/view/AKR20261223132500008",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "피치, 韓 AA- 유지, 내년 성장률 3.7%",
+   "lines": [
+    "신용등급 AA-, 전망 안정적 유지, 올해 3.8%, 내년 3.7% 성장 전망함",
+    "한은이 내년 상반기 두 차례 올려 기준금리 3.75%까지 인상 후 2028년까지 동결 예상함",
+    "반도체 수요 정상화로 2028년 성장률 2.5% 둔화 전망, AI 수출 의존도가 하방 변수로 해석됨"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261223177051008",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 5,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "삼성전자와 SK하이닉스가 12월 31일을 신경 쓰는 이유",
+   "url": "https://blog.naver.com/ranto28/224527449434",
+   "published_kst": "2026-12-23 08:22"
+  },
+  {
+   "title": "차세대 비만치료제 전쟁 (feat 글렘웨이 vs 레타트루타이드)",
+   "url": "https://blog.naver.com/ranto28/224527682116",
+   "published_kst": "2026-12-24 00:10"
+  },
+  {
+   "title": "엔비디아의 신용등급이 떨어진 비밀",
+   "url": "https://blog.naver.com/ranto28/224528705258",
+   "published_kst": "2026-12-24 07:20"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
