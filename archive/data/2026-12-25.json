@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-25",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "SK하이닉스, AI 펀드 13조 출자 결정",
+   "lines": [
+    "내년 1~12월 AI, 반도체 펀드에 100억달러(약 13.4조원) 간접 출자함",
+    "로봇, 자율주행, 데이터센터 등 AI 연관 분야 투자, 올해 출자 결정액 최대 200억달러임",
+    "메모리 이익을 AI 밸류체인 투자로 넓히는 행보로 해석됨"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12242458",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 5,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "자동차, 모빌리티",
+   "label": "산업/자동차, 모빌리티",
+   "region": "국내",
+   "headline": "골드만삭스, 티맵모빌리티 6000억 인수",
+   "lines": [
+    "지분 81.5%를 약 6000억원에 인수, SK스퀘어는 지분 10% 2대주주로 잔류함",
+    "100% 기준 기업가치 약 7300억원으로, 2022년 투자 당시 2조2000억원의 3분의 1 수준임",
+    "TMAP 오토의 해외 완성차 공급 확대가 성패를 가를 것으로 해석됨"
+   ],
+   "source": "뉴스핌 산업",
+   "url": "http://www.newspim.com/news/view/20261224000957",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 7,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "에너지",
+   "label": "산업/에너지",
+   "region": "국내",
+   "headline": "LS일렉, 블룸에너지 누적 수주 5억달러",
+   "lines": [
+    "연료전지와 배전 솔루션 결합, 1년 6개월 만에 누적 수주 5억달러(약 6700억원) 돌파함",
+    "3분기 북미 매출 약 5000억원으로 75% 증가, 수주 잔액 7조원임",
+    "전력망 부족이 데이터센터 현장 발전과 전력기기 수요를 키우는 것으로 해석됨"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12242097",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "국민연금, 국내주식 허용범위 축소",
+   "lines": [
+    "내년 1월부터 국내주식 SAA 허용범위를 ±4%포인트로 조정, 한시적 확대는 종료함",
+    "환헤지 한시 조치는 내년 말까지 1년 연장, 환 중립 성과평가 도입함",
+    "증시 반등 시 리밸런싱 매도 압력이 커질 수 있어 수급 변수로 해석됨"
+   ],
+   "source": "매일경제 경제",
+   "url": "https://www.mk.co.kr/news/economy/12242659",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 6,
+   "popular": "매일경제 2위"
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "내년 성장률 3.9% 전망, 50조 민생 투입",
+   "lines": [
+    "2027년 경제정책방향에서 일자리, 서민금융, 주거에 50조원 규모 민생 프로젝트 제시함",
+    "올해 성장률 3.8% 전망에도 1~9월 가계 실질소득은 0.1% 감소함",
+    "재정 지원만으로 임금 격차 등 구조적 양극화 해소에는 한계가 있다는 해석임"
+   ],
+   "source": "뉴스핌 경제",
+   "url": "http://www.newspim.com/news/view/20261224000948",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "주절주절...오늘 못하면 평생 하지 못하는 것, 블로그 조회수 1억",
+   "url": "https://blog.naver.com/ranto28/224529747986",
+   "published_kst": "2026-12-24 20:46"
+  },
+  {
+   "title": "크리스마스에 읽는 제주도 이야기",
+   "url": "https://blog.naver.com/ranto28/224529139121",
+   "published_kst": "2026-12-25 00:10"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
