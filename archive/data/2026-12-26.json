@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-26",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "자동차, 모빌리티",
+   "label": "산업/자동차, 모빌리티",
+   "region": "국내",
+   "headline": "닛산, 도요타와 혼다에 동시 협력 타진",
+   "lines": [
+    "도요타와 HEV 구동계 공급 협의, 혼다와 출자 논의 재개함",
+    "6개월간 현금 4930억엔 소진, 내년 6000억엔 사채 상환 앞둠",
+    "중국차 공세에 일본 완성차 진영 재편 가속될 신호임"
+   ],
+   "source": "한국경제 경제",
+   "url": "https://www.hankyung.com/article/2026122521457",
+   "relaxed": [
+    "reaction"
+   ],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "에너지",
+   "label": "산업/에너지",
+   "region": "국내",
+   "headline": "정유사 \"최고가제 손실 5.7조, 보전 2조뿐\"",
+   "lines": [
+    "정부, 2~3분기 손실보전액 2조752억원 확정함",
+    "업계 추산과 3조6000억원 차이, 원가 산정 기준 이견임",
+    "배임 논란 우려로 이의신청 주저, 수출 한도 확대 요구 가능성 있음"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12243069",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": "매일경제 11위"
+  },
+  {
+   "category": "산업",
+   "sector": "화학, 철강, 소재",
+   "label": "산업/화학, 철강, 소재",
+   "region": "국내",
+   "headline": "OCI, 반도체 소재 기업으로 전환 가속",
+   "lines": [
+    "인산 생산 3만t으로 확대, 추가 증설 검토함",
+    "SK실트론과 8065억원 규모 폴리실리콘 장기계약 체결함",
+    "석유화학 부진 속 탈중국 소재 공급망이 새 성장축 될 전망임"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12243007",
+   "relaxed": [
+    "reaction"
+   ],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "국민연금, 내년 국내주식 투자 상한 축소",
+   "lines": [
+    "한시 SAA 확대 종료, 허용범위 ±6%p에서 ±4%p로 조정함",
+    "국내주식 상한 28.8%에서 26.8%로 하향, 목표비중 20.8% 유지함",
+    "증시 반등 시 리밸런싱 매도 부담 재부각 소지 있음"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451329",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": "연합인포맥스 3위"
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "달러지수 올해 7.9% 상승, 4년 만에 최대",
+   "lines": [
+    "연준 내년 1월 인상 확률 85%, 2027년 2~3차례 인상 전망함",
+    "유로 8.8% 하락, 원화는 달러 대비 7.8% 강세임",
+    "긴축 기대 대부분 반영돼 추가 달러 상승은 제한적이라는 시각임"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261225016900009",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "한국은행이 세종시로 가도 될까? (feat. 미국, 스위스, 브라질)",
+   "url": "https://blog.naver.com/ranto28/224530689715",
+   "published_kst": "2026-12-26 00:10"
+  }
+ ],
+ "weekly_report": {
+  "company": "SK이노베이션",
+  "broker": "iM증권",
+  "title": "정유 외에 엔무브, E&S, On 등에서도 전쟁 이전 대비 높아진 이익 체력",
+  "date": "2026-11-24",
+  "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654499",
+  "source": "한경 컨센서스",
+  "issue": "SK이노베이션 SKIET 흡수합병 확정, 인천석화 지분 50% 매각",
+  "issue_basis": "12/22~12/23 이틀간 9개 매체 보도, 이번 주 이슈 점수 1위",
+  "lines": [
+   "목표주가 19만원으로 하향, 매수 의견 유지함",
+   "엔무브, E&S, On 이익 체력 개선으로 정유 외 수익원 확대 평가임"
+  ],
+  "long_summary": [
+   "iM증권, 목표주가 19만원으로 하향하고 투자의견 매수 유지함",
+   "11월 이후 종전 기대로 유가 급락, 4분기 재고평가손실과 정제마진 역래깅 불가피하다고 봄",
+   "중동 러시아 정제설비 차질은 글로벌 생산량의 5~6%여서 2027년 정유 호시황 지속 전망임",
+   "엔무브는 기유 가격 인상과 미국 정유사 신규 고객 확보로 반사수혜 확대됨",
+   "E&S는 호주 CB 가스전 가동으로 LNG를 상대적으로 저가 조달함",
+   "On은 BOSK 청산으로 비용 부담이 낮아졌고 2027년 북미 ESS 출하 시작으로 적자 축소 전망임"
+  ]
+ },
+ "shortfall_reason": null
+}
