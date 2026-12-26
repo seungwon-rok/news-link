@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-27",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "美 반도체 수출통제법, 韓 장비업계 긴장",
+   "lines": [
+    "美 의회, 동맹국 장비 수출과 수리까지 제한 가능한 법안 통과",
+    "삼성, SK하이닉스 기존 中공장은 규제 예외 전망",
+    "국내 장비업체의 대중 유지보수 매출 불확실성 확대 신호임"
+   ],
+   "source": "뉴스핌 경제",
+   "url": "http://www.newspim.com/news/view/20261224001115",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "자동차, 모빌리티",
+   "label": "산업/자동차, 모빌리티",
+   "region": "국내",
+   "headline": "골드만삭스, 티맵모빌리티 6000억에 인수",
+   "lines": [
+    "SK스퀘어 보유 지분 81.5% 매입, 기업가치 약 7300억원",
+    "SK스퀘어는 2대 주주 유지, 공정위 심사 남음",
+    "AI, 반도체 중심 포트폴리오 재편이 모빌리티 지배구조 변화로 이어진 사례임"
+   ],
+   "source": "디일렉",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67408",
+   "relaxed": [
+    "reaction"
+   ],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "에너지",
+   "label": "산업/에너지",
+   "region": "국내",
+   "headline": "정유업계, 최고가격제 손실보전 불복 고심",
+   "lines": [
+    "2분기 보전액 1조674억원, 업계 추산 손실 3.6조원의 3분의 1 미만",
+    "이의신청 시한 내달 2~4일, 행정소송 직행 가능성 제기",
+    "가격 규제 비용 분담을 둘러싼 정부와 정유사 갈등 확대 전망임"
+   ],
+   "source": "연합뉴스 산업",
+   "url": "https://www.yna.co.kr/view/AKR20261224150900003",
+   "relaxed": [
+    "reaction"
+   ],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "외국인 11.5조 순매도, 코스피 비중 8개월 최저",
+   "lines": [
+    "12월 13거래일 연속 순매도, 전기전자에서 9.9조원 매도",
+    "외국인 보유 비중 37.27%, 삼성전자는 45.53%로 17년 만에 최저",
+    "반도체 쏠림 매도가 수급 부담 요인, 복귀 여부가 새해 변수임"
+   ],
+   "source": "매일경제 증권",
+   "url": "https://www.mk.co.kr/news/stock/12243136",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "국금센터 \"내년 美 물가 예상보다 빨리 둔화 가능\"",
+   "lines": [
+    "연준은 12월 25bp 인상해 4.00~4.25%, 내년 말 전망 4.6%로 상향",
+    "에너지, 관세, AI 투자 요인이 약해지면 둔화 가능성 있음",
+    "긴축 지속 기간이 내년 통화정책의 핵심 변수라는 해석임"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451341",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": "연합인포맥스 6위"
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "한국은행 적립금을 서민금융 지원에 활용한다고?",
+   "url": "https://blog.naver.com/ranto28/224531155030",
+   "published_kst": "2026-12-26 09:16"
+  },
+  {
+   "title": "스테이크와 생선요리가 동시에 나오는 비밀 (feat. 리츠,라 플랑끄)",
+   "url": "https://blog.naver.com/ranto28/224530553449",
+   "published_kst": "2026-12-27 00:10"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
