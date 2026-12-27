@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-28",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "SK하이닉스, HBM4E 8단 조기 양산 개시",
+   "lines": [
+    "10나노급 6세대 기반 32GB 8단 제품 양산 돌입함",
+    "핀당 16Gbps 이상 속도, 전력효율 20% 이상 개선함",
+    "빅테크 수요가 8단 중심으로 재편, 차세대 HBM 주도권 경쟁 가속 전망임"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451364",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": "연합인포맥스 5위"
+  },
+  {
+   "category": "산업",
+   "sector": "에너지",
+   "label": "산업/에너지",
+   "region": "국내",
+   "headline": "대미투자 1호 엔시날 발전소, 韓 기자재 수주 구체화",
+   "lines": [
+    "총사업비 223억달러 중 100억달러 송금 의결함",
+    "HD현대일렉트릭 변압기 공급, 두산에너빌 증기터빈 막판 협상 중임",
+    "투자금 대비 국내 일감 확보 여부가 성과의 관건으로 보임"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12243736",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": "매일경제 6위"
+  },
+  {
+   "category": "산업",
+   "sector": "조선, 방산, 기계",
+   "label": "산업/조선, 방산, 기계",
+   "region": "국내",
+   "headline": "K조선 수주 목표 달성, 中 추격은 거세져",
+   "lines": [
+    "HD한국조선해양 수주 242억달러로 목표 103.8% 달성함",
+    "1~3분기 조선 3사 영업이익 7조원 돌파함",
+    "LNG선 올해 76척 중 韓 44척, 中 32척으로 추격 중임",
+    "주력 LNG선 점유율 방어가 수익성 지속의 변수로 보임"
+   ],
+   "source": "머니투데이",
+   "url": "https://www.mt.co.kr/industry/2026/12/28/2026122719411731321",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "삼성전자 역대급 배당락, 연말 증시 최대 변수",
+   "lines": [
+    "삼성전자 올해 주주환원 90조~110조원 예상함",
+    "배당성향 25% 가정 시 주당 6270원, 코스피200 배당락률 1.24%로 삼성전자 기여도 91% 추정됨",
+    "연말 지수 방향이 삼성전자 배당락에 좌우될 가능성 큼"
+   ],
+   "source": "매일경제 증권",
+   "url": "https://www.mk.co.kr/news/stock/12243636",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": "매일경제 20위"
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "한은, 내년 물가 2% 웃돌 전망 긴축 지속",
+   "lines": [
+    "2027년 통화신용정책 운영방향서 물가 상당 기간 목표 상회 전망함",
+    "금리인상 직접 문구는 빠졌으나 상반기까지 긴축 기조 지속 분석 우세함",
+    "주택시장, 가계부채, 지정학 리스크 변수로 제시함"
+   ],
+   "source": "머니투데이",
+   "url": "https://www.mt.co.kr/economy/2026/12/28/2026122719041946034",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "주절주절...대구탕 이야기",
+   "url": "https://blog.naver.com/ranto28/224532206415",
+   "published_kst": "2026-12-27 09:04"
+  },
+  {
+   "title": "미국 반도체 vs 중국 희토류 전쟁이 다시 시작되나?",
+   "url": "https://blog.naver.com/ranto28/224532313154",
+   "published_kst": "2026-12-28 00:10"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
