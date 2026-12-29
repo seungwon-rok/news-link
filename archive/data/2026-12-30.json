@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-30",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "AI 맞춤칩용 HBM 수요, 2028년 35배 전망",
+   "lines": [
+    "카운터포인트리서치, ASIC용 HBM 수요가 2028년 2024년의 35배 전망함",
+    "AI 추론 확대로 KV 캐시 커져 경쟁 축이 속도에서 용량으로 확대됨",
+    "2027년 HBM 점유율은 삼성 40%, SK하이닉스 37% 예상, 용량 경쟁이 HBM5 승부처 될 전망임"
+   ],
+   "source": "뉴스핌 산업",
+   "url": "http://www.newspim.com/news/view/20261229000933",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "AI, 소프트웨어",
+   "label": "산업/AI, 소프트웨어",
+   "region": "국내",
+   "headline": "구글 제미나이4 코드 해킹 피해, FBI 수사",
+   "lines": [
+    "해커가 직원 인증정보 허점으로 제미나이4 모델 2종 코드 일부 탈취함",
+    "구글은 고객, 학습 데이터 접근 흔적 없다 밝힘, 알파벳 1%대 하락함",
+    "가중치 포함 여부는 미확인, AI 모델이 해킹 표적이 됐다는 신호임"
+   ],
+   "source": "매일경제 경제",
+   "url": "https://www.mk.co.kr/news/it/12245656",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "에너지",
+   "label": "산업/에너지",
+   "region": "국내",
+   "headline": "해상풍력 예비지구 첫 지정, 전북 충남 2.5GW",
+   "lines": [
+    "전북 1.5GW, 충남 1GW 지정, 2031년까지 총 25GW 지정 계획임",
+    "정부가 2년간 기본설계 직접 수립 후 발전지구 지정, 사업자 선정함",
+    "내년 최대 100MW 부유식 실증 추진, 계획입지제로 사업 속도 높일 전망임"
+   ],
+   "source": "연합뉴스 산업",
+   "url": "https://www.yna.co.kr/view/AKR20261229152200530",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "코스피 1.93% 반등, 5200선 회복",
+   "lines": [
+    "배당락일에도 5,238.44 마감, 코스닥은 3.27% 상승함",
+    "개인 5,248억원 순매수, 외국인 4,195억원 순매도함",
+    "쿠바 공습 영향은 제한적, 태양광, 방산 등 산업재 강세 흐름임"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261229134051008",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "내년 국고채 219.8조 발행, 개인투자 확대",
+   "lines": [
+    "순발행 91.3조, 차환 128.6조, 상반기에 55~60% 발행 계획임",
+    "개인투자용 국채 3조+α, 최소 청약 1만원으로 인하함",
+    "입찰 담합 재발 방지 위해 전문딜러 인수의무 평가 개편함"
+   ],
+   "source": "연합뉴스 경제",
+   "url": "https://www.yna.co.kr/view/AKR20261229142900002",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "효성그룹 조석래 회장의 죽음의 미스테리 A/S (feat. TPN)",
+   "url": "https://blog.naver.com/ranto28/224535024035",
+   "published_kst": "2026-12-29 11:00"
+  },
+  {
+   "title": "미래대응기금이 실제로 돈을 굴리기 시작했다. 의미는?",
+   "url": "https://blog.naver.com/ranto28/224533411651",
+   "published_kst": "2026-12-30 00:10"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
