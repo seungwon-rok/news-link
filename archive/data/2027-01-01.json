@@ -1,0 +1,110 @@
+{
+ "date": "2027-01-01",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "인터넷 플랫폼, 게임, 콘텐츠",
+   "label": "산업/인터넷 플랫폼, 게임, 콘텐츠",
+   "region": "국내",
+   "headline": "공정위, 네이버-두나무 결합 불허",
+   "lines": [
+    "공정위가 8개 시장 경쟁 제한 우려로 네이버파이낸셜의 두나무 100% 취득 금지함",
+    "수직, 혼합결합 금지는 첫 사례로 조건부 승인 의견을 전원회의가 뒤집음",
+    "원화 스테이블코인 경쟁이 은행 중심 제휴로 재편될 가능성 있음"
+   ],
+   "source": "비즈니스포스트",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455713",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "2차전지",
+   "label": "산업/2차전지",
+   "region": "국내",
+   "headline": "에코프로비엠, SK온 양극재 계약 84% 감액",
+   "lines": [
+    "SK온향 양극재 공급계약을 10조1102억원에서 1조5851억원으로 변경함",
+    "북미 전기차 세액공제 종료와 고객사 생산 조정 영향이며 캐나다 공장 공사는 중단 상태임",
+    "전기차 의존 소재사의 북미 투자 재조정 확산 전망임"
+   ],
+   "source": "디일렉",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67642",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "자동차, 모빌리티",
+   "label": "산업/자동차, 모빌리티",
+   "region": "국내",
+   "headline": "트럼프, 중국산 자동차 美 판매 금지법 서명",
+   "lines": [
+    "중국 지분 25% 초과 완성차의 미국 수입, 판매, 제조를 최소 2042년까지 금지함",
+    "2030년부터 기준 20%로 강화, 2032년까지 대형 트럭과 버스로 확대함",
+    "미국 시장 경쟁 구도가 비중국계 업체 중심으로 재편될 전망임"
+   ],
+   "source": "연합뉴스 마켓",
+   "url": "https://www.yna.co.kr/view/AKR20261231084051009",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 3,
+   "popular": ""
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "뉴욕증시 4거래일 연속 하락 마감",
+   "lines": [
+    "다우 49,520.78(-0.88%), S&P500 7,265.61(-0.90%), 나스닥 24,493.17(-0.96%) 마감함",
+    "이란 추가 공습 검토, 구리 관세, 미 10년물 5.2% 안팎 급등이 부담으로 작용함",
+    "연간 S&P500은 6.13% 상승했으나 금리와 유가가 새해 변수로 부각됨"
+   ],
+   "source": "연합뉴스 마켓",
+   "url": "https://www.yna.co.kr/view/AKR20270101011651072",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "美 10년물 금리 5% 웃돌며 연말 마감",
+   "lines": [
+    "10년물 금리가 5.2% 안팎으로 급등해 연말 기준 2001년 이후 처음 5% 상회함",
+    "이란 공격 재개 검토에 따른 유가 급등과 정제 구리 관세가 금리 급등을 자극함",
+    "고금리 장기화가 위험자산 밸류에이션과 한국 환율에 부담 줄 전망임"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452165",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "주절주절..부산여행과  먹은 것들...",
+   "url": "https://blog.naver.com/ranto28/224537764522",
+   "published_kst": "2026-12-31 11:00"
+  },
+  {
+   "title": "건강보험공단의 5,192억원짜리 엑셀 오류 이슈가 뭘까?",
+   "url": "https://blog.naver.com/ranto28/224538020706",
+   "published_kst": "2027-01-01 00:10"
+  }
+ ],
+ "weekly_report": null,
+ "shortfall_reason": null
+}
