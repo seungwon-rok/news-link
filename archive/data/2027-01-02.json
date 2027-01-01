@@ -1,0 +1,140 @@
+{
+ "date": "2027-01-02",
+ "version": 2,
+ "items": [
+  {
+   "category": "산업",
+   "sector": "반도체",
+   "label": "산업/반도체",
+   "region": "국내",
+   "headline": "모바일 D램 1분기 두 자릿수 상승 전망",
+   "lines": [
+    "삼성전자 30% 인상 요구를 애플이 수용한 것으로 전해짐",
+    "1분기 LPDDR4X 4GB 21% 상승, 낸드 UFS는 8% 하락 전망",
+    "HBM과 DDR5 집중으로 공급 부족, 세트업체 원가 부담 확대 해석됨"
+   ],
+   "source": "매일경제 기업",
+   "url": "https://www.mk.co.kr/news/business/12247644",
+   "relaxed": [
+    "reaction"
+   ],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "자동차, 모빌리티",
+   "label": "산업/자동차, 모빌리티",
+   "region": "국내",
+   "headline": "트럼프, 美 공장 증설 완성차에 10% 우대관세",
+   "lines": [
+    "미국 내 연간 생산 순증가분만큼 낮은 관세율 허용, 한국산 15%에서 10% 가능",
+    "올해 말까지 증설 계획 제출과 상무부 승인 필요",
+    "대미 투자 확대 압박이 관세 혜택과 맞물리는 구조로 해석됨"
+   ],
+   "source": "머니투데이",
+   "url": "https://www.mt.co.kr/world/2027/01/01/2027010123492533328",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 4,
+   "popular": ""
+  },
+  {
+   "category": "산업",
+   "sector": "금융",
+   "label": "산업/금융",
+   "region": "국내",
+   "headline": "네이버파이낸셜-두나무 결합 무산, 미래에셋 8천억 묶여",
+   "lines": [
+    "주식교환 재협의로 교환비율과 3월 일정 삭제됨",
+    "미래에셋 지분 30%, 투자금 7992억원 회수 경로 불투명",
+    "두나무 장외가 매입가 대비 76% 낮아 평가손실 1.67조원",
+    "핀테크 지배구조 재편 불확실성 확대 신호임"
+   ],
+   "source": "매일경제 증권",
+   "url": "https://www.mk.co.kr/news/stock/12247790",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": "매일경제 15위"
+  },
+  {
+   "category": "증시",
+   "sector": null,
+   "label": "증시",
+   "region": "국내",
+   "headline": "뉴욕증시 4일 연속 하락, 연말 성적 1996년 이후 최악",
+   "lines": [
+    "다우 0.88%, S&P500 0.90%, 나스닥 0.96% 하락 마감",
+    "이란 공습 보도에 유가 급등, 구리 15% 관세와 美 10년물 5.2% 부담",
+    "지정학과 금리가 밸류에이션 부담을 키운 하루였다는 해석임"
+   ],
+   "source": "한국경제 증권",
+   "url": "https://www.hankyung.com/article/2027010146247",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 2,
+   "popular": ""
+  },
+  {
+   "category": "Macro",
+   "sector": null,
+   "label": "Macro",
+   "region": "국내",
+   "headline": "연준, 1분기 2회 추가 인상 전망 제기",
+   "lines": [
+    "대신증권, 최종금리 4.75%(상단) 전망하며 인상 횟수 1회에서 2회로 상향",
+    "12월 FOMC 의사록, 거의 모든 위원이 추가 인상 필요 판단",
+    "고금리 장기화 시 원화와 증시 부담 요인으로 해석됨"
+   ],
+   "source": "연합인포맥스",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452181",
+   "relaxed": [],
+   "exclusive": false,
+   "coverage": 1,
+   "popular": "연합인포맥스 8위"
+  }
+ ],
+ "blog_posts": [
+  {
+   "title": "주절주절...부대찌개 이야기",
+   "url": "https://blog.naver.com/ranto28/224539108306",
+   "published_kst": "2027-01-01 11:00"
+  },
+  {
+   "title": "SK하이닉스가 20년된 구형 DUV를 9조원어치나 사는 비밀",
+   "url": "https://blog.naver.com/ranto28/224539637156",
+   "published_kst": "2027-01-02 00:10"
+  },
+  {
+   "title": "2026년 마지막날 미국 국채가 발작한 이유",
+   "url": "https://blog.naver.com/ranto28/224540073969",
+   "published_kst": "2027-01-02 07:30"
+  }
+ ],
+ "weekly_report": {
+  "company": "SK하이닉스",
+  "broker": "신한투자증권",
+  "title": "다시 한 번 언급될 Sold-out",
+  "date": "2026-12-30",
+  "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261230_company_560880000.pdf",
+  "source": "네이버 증권 리서치",
+  "issue": "SK하이닉스 HBM4E 양산, ASML 장비 9.3조 구매",
+  "issue_basis": "이번 주 3일 등장, 보도 매체 8곳",
+  "lines": [
+   "목표주가 190만원으로 37% 하향, 투자의견 매수 유지",
+   "4Q26 영업이익 100조원 상회 전망",
+   "중국 CSP 재고 조정 반영해 출하 하향"
+  ],
+  "long_summary": [
+   "투자의견 매수 유지, 목표주가 190만원으로 37% 하향(현재가 115.7만원, 상승여력 64.2%)",
+   "4Q26 매출 123.9조원(+18%), 영업이익 100조원(+20%) 전망",
+   "중국 CSP 데이터센터 증설 차질로 DRAM 출하 증가율 20%, NAND 1%로 하향",
+   "HBM4 비중 확대와 eSSD 확대로 ASP 상승(DRAM +9%, NAND +11%) 가정 유지",
+   "영업이익률 2026년 78%, 2027년 80% 초과 기대",
+   "27F PBR 1.3배로 업종 내 최저, 분기별 자사주 매입과 소각 기대"
+  ]
+ },
+ "shortfall_reason": null
+}
